@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+/* ===== Header ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem auto;
+    max-width: 1500px;
+    padding: 0 1rem;
+}
+
+/* ===== Navigation ===== */
+.navigation ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: cyan;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.navigation a:hover {
+    color: red;
+}
+
+/* ===== Line ===== */
+hr {
+    opacity: 0.3;
+}
+
+/* ===== Hero ===== */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem auto;
+    max-width: 1200px;
+    color: white;
+}
+
+/* ===== Hero Text ===== */
+.herosub {
+    max-width: 600px;
+}
+
+.herosub img {
+    width: 40px;
+    margin-bottom: 1rem;
+}
+
+.name {
+    font-size: 3rem;
+}
+
+.job {
+    font-size: 2rem;
+    color: cyan;
+    margin-bottom: 2rem;
+}
+
+/* ===== Buttons ===== */
+.herobuttons {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.herobuttons a {
+    padding: 0.8rem 2rem;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact {
+    background: cyan;
+    color: black;
+}
+
+.cvload {
+    border: 2px solid cyan;
+    color: cyan;
+}
+
+.contact:hover,
+.cvload:hover {
+    background: white;
+    color: black;
+    transform: scale(1.05);
+}
+
+/* ===== Hero Image ===== */
+.hero img:last-child {
+    width: 400px;
+}
+
+/* ===================== */
+/* 📱 Mobile Responsive */
+/* ===================== */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .navigation ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        margin: 3rem auto;
+    }
+
+    .name {
+        font-size: 2.2rem;
+    }
+
+    .job {
+        font-size: 1.4rem;
+    }
+
+    .herobuttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero img:last-child {
+        width: 260px;
+        margin-top: 2rem;
+    }
+}
